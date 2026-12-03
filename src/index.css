@@ -1,0 +1,371 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Outfit', sans-serif;
+}
+
+.main {
+  min-height: 100dvh;
+  width: 100%;
+  background: #071c17;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 12px;
+}
+
+.tasbeeh-card {
+  width: 400px;
+  max-width: 100%;
+  background: #102b23;
+  border: 1px solid #24473a;
+  border-radius: 26px;
+  padding: 22px;
+  color: white;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+.top {
+  text-align: center;
+}
+
+.icon {
+  width: 52px;
+  height: 52px;
+  border: 1px solid #c6a45d;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #d5b56c;
+  font-size: 27px;
+  margin: auto;
+}
+
+.top h1 {
+  font-size: 23px;
+  margin-top: 12px;
+  font-weight: 600;
+}
+
+.top p {
+  color: #9aafa5;
+  margin-top: 4px;
+  font-size: 13px;
+}
+
+.target {
+  margin-top: 18px;
+  background: #18372c;
+  border: 1px solid #2c5141;
+  padding: 12px 14px;
+  border-radius: 13px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.target span {
+  color: #a8bcb1;
+  font-size: 13px;
+}
+
+.target h3 {
+  color: #d6b66c;
+  font-size: 16px;
+}
+
+.counter {
+  margin: 25px 0 20px;
+  text-align: center;
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+.count {
+  width: 175px;
+  height: 175px;
+  border-radius: 50%;
+  border: 7px solid #24473a;
+  outline: 2px solid #c6a45d;
+  outline-offset: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: auto;
+  font-size: 55px;
+  font-weight: 600;
+  color: #d6b66c;
+  background: #0b211a;
+}
+
+.counter p {
+  margin-top: 15px;
+  color: #b8c9bf;
+  letter-spacing: 3px;
+  font-size: 13px;
+}
+
+.controls {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.controls button {
+  height: 58px;
+  border: none;
+  border-radius: 14px;
+  cursor: pointer;
+  transition: 0.25s;
+  font-family: inherit;
+}
+
+.minus-btn {
+  width: 30%;
+  background: #18372c;
+  border: 1px solid #385849 !important;
+  color: #d6b66c;
+  font-size: 30px;
+}
+
+.count-btn {
+  flex: 1;
+  background: #c6a45d;
+  color: #10251c;
+  font-size: 32px;
+  font-weight: 600;
+}
+
+.minus-btn:hover {
+  background: #254a3a;
+  transform: scale(1.03);
+}
+
+.count-btn:hover {
+  background: #dfc27e;
+  transform: scale(1.03);
+}
+
+.reset-btn {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  background: transparent;
+  border: 1px solid #385849;
+  border-radius: 12px;
+  color: #c6d4cc;
+  font-family: inherit;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.reset-btn:hover {
+  background: #1c3b2f;
+}
+
+.bottom {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 18px;
+  font-size: 12px;
+  color: #b4c7bc;
+}
+
+.progress {
+  height: 7px;
+  width: 100%;
+  background: #294638;
+  border-radius: 20px;
+  margin-top: 10px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  width: 0%;
+  height: 100%;
+  background: #c6a45d;
+  border-radius: 20px;
+}
+
+.lasting{
+  display: flex;
+  justify-content: end;
+  align-content: end;
+}
+
+.footer{
+  height: 100%;
+  width: 55%;
+  background-color: transparent;
+}
+
+.selection{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.selection > .flex > .action{
+  width: 110px;
+  height: 33px;
+  color: #c6a45d;
+  font-size: 22px;
+  border: 1px solid #d6b66c;
+  border-radius: 10px;
+  padding: 5px 5px 15px 5px;
+  user-select: none;
+  transition: all 2.3s ease;
+  transform: translateX(360deg);
+  margin-left: -20px;
+}
+
+.selection > .flex > .action:hover{
+  background-color: #d6b66c;
+  color: #80704e;
+  cursor: pointer;
+  
+}
+
+.tasbhee{
+  background-color: #071c17;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 2px;
+  
+}
+
+.tasbhee > p{
+  transition: all 0.3s ease;
+  transform: translateX(360deg);
+  padding: 5px;
+  border: 1px solid #c6a45d;
+  border-radius: 5px;
+  color: white;
+  width: 100px;
+  height: 30px;
+  user-select: none;
+}
+
+.tasbhee > p:hover{
+  background-color: #10251c;
+  color: #c6a45d;
+  cursor: pointer;
+}
+
+.top > .icon,
+.footer > p{
+  user-select: none;
+}
+
+.hii{
+  background-color: navy;
+  height: 100vh;
+  width: 100%;
+}
+
+/* Small screens */
+@media (max-width: 480px) {
+
+  .tasbeeh-card {
+    padding: 20px 17px;
+    border-radius: 23px;
+  }
+
+  .count {
+    width: 160px;
+    height: 160px;
+    font-size: 48px;
+  }
+
+  .top h1 {
+    font-size: 21px;
+  }
+
+  .flex{
+    width: 180px;
+    margin-top: 30px;
+  }
+
+  .selection{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.tasbhee{
+  width: 70%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-right: 29vw;
+}
+
+}
+
+/* Short height screens */
+@media (max-height: 700px) {
+  .tasbeeh-card {
+    padding: 15px 18px;
+  }
+
+  .icon {
+    width: 42px;
+    height: 42px;
+    font-size: 22px;
+  }
+
+  .top h1 {
+    margin-top: 8px;
+    font-size: 20px;
+  }
+
+  .target {
+    margin-top: 12px;
+    padding: 10px;
+  }
+
+  .counter {
+    margin: 18px 0 15px;
+  }
+
+  .count {
+    width: 140px;
+    height: 140px;
+    font-size: 45px;
+  }
+
+  .counter p {
+    margin-top: 10px;
+  }
+
+  .controls button {
+    height: 48px;
+  }
+
+  .reset-btn {
+    padding: 10px;
+    margin-top: 8px;
+  }
+
+  .bottom {
+    margin-top: 12px;
+  }
+
+  .footer {
+    margin-top: 10px;
+  }
+
+}
