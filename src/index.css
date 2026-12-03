@@ -297,6 +297,10 @@ body {
     margin-top: 30px;
   }
 
+   .flex > .action{
+    width: 114px;
+   }
+
   .selection{
   display: flex;
   justify-content: center;
