@@ -216,7 +216,7 @@ body {
 }
 
 .selection > .flex > .action{
-  width: 110px;
+  width: fit-content;
   height: 33px;
   color: #c6a45d;
   font-size: 22px;
@@ -237,6 +237,7 @@ body {
 }
 
 .tasbhee{
+  /* width: 10px; */
   background-color: #071c17;
   display: flex;
   flex-direction: column;
@@ -298,7 +299,7 @@ body {
   }
 
    .flex > .action{
-    width: 114px;
+    width: fit-content;
    }
 
   .selection{
@@ -310,11 +311,11 @@ body {
 }
 
 .tasbhee{
-  width: 70%;
+  width: 65%;
   display: flex;
   justify-content: center;
   align-items: center;
-  margin-right: 29vw;
+  margin-right: 27vw;
 }
 
 }
