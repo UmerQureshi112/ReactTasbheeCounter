@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap");
 
 * {
   margin: 0;
@@ -7,7 +7,7 @@
 }
 
 body {
-  font-family: 'Outfit', sans-serif;
+  font-family: "Outfit", sans-serif;
 }
 
 .main {
@@ -120,6 +120,7 @@ body {
 }
 
 .controls button {
+  user-select: none;
   height: 58px;
   border: none;
   border-radius: 14px;
@@ -196,26 +197,26 @@ body {
   border-radius: 20px;
 }
 
-.lasting{
+.lasting {
   display: flex;
   justify-content: end;
   align-content: end;
 }
 
-.footer{
+.footer {
   height: 100%;
   width: 55%;
   background-color: transparent;
 }
 
-.selection{
+.selection {
   display: flex;
   justify-content: space-between;
   align-items: center;
   gap: 20px;
 }
 
-.selection > .flex > .action{
+.selection > .flex > .action {
   width: fit-content;
   height: 33px;
   color: #c6a45d;
@@ -229,24 +230,22 @@ body {
   margin-left: -20px;
 }
 
-.selection > .flex > .action:hover{
+.selection > .flex > .action:hover {
   background-color: #d6b66c;
   color: #80704e;
   cursor: pointer;
-  
 }
 
-.tasbhee{
+.tasbhee {
   /* width: 10px; */
   background-color: #071c17;
   display: flex;
   flex-direction: column;
   justify-content: center;
   gap: 2px;
-  
 }
 
-.tasbhee > p{
+.tasbhee > p {
   transition: all 0.3s ease;
   transform: translateX(360deg);
   padding: 5px;
@@ -258,18 +257,18 @@ body {
   user-select: none;
 }
 
-.tasbhee > p:hover{
+.tasbhee > p:hover {
   background-color: #10251c;
   color: #c6a45d;
   cursor: pointer;
 }
 
 .top > .icon,
-.footer > p{
+.footer > p {
   user-select: none;
 }
 
-.hii{
+.hii {
   background-color: navy;
   height: 100vh;
   width: 100%;
@@ -277,7 +276,6 @@ body {
 
 /* Small screens */
 @media (max-width: 480px) {
-
   .tasbeeh-card {
     padding: 20px 17px;
     border-radius: 23px;
@@ -293,31 +291,30 @@ body {
     font-size: 21px;
   }
 
-  .flex{
+  .flex {
     width: 180px;
     margin-top: 30px;
   }
 
-   .flex > .action{
+  .flex > .action {
     width: fit-content;
-   }
+  }
 
-  .selection{
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  flex-direction: column;
-  gap: 10px;
-}
+  .selection {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+  }
 
-.tasbhee{
-  width: 65%;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  margin-right: 27vw;
-}
-
+  .tasbhee {
+    width: 65%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 27vw;
+  }
 }
 
 /* Short height screens */
@@ -372,5 +369,4 @@ body {
   .footer {
     margin-top: 10px;
   }
-
 }
