@@ -3,6 +3,8 @@ import { defineConfig } from 'vite'
 
 // https://vite.dev/config/
 export default defineConfig({
-  base: "/ReactTasbheeCounter/",
+  base: process.env.DEPLOY_TARGET === "github"
+    ? "/ReactTasbheeCounter/"
+    : "/",
   plugins: [react()],
 })
